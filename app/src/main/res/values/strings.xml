@@ -1,3 +1,26 @@
 <resources>
     <string name="app_name">AudioExtract</string>
+
+    <string name="title"> Scoate sunetul din orice video! </string>
+    <string name="subTitle"> Alege un video de pe telefon. Sunetul se copiază fără pierderi de calitate.</string>
+    <string name="no_video"> Niciun video ales. </string>
+
+    <string name="pick_video"> Alege video. </string>
+    <string name="convert"> Convertește </string>
+    <string name="cancel"> Anulează </string>
+    <string name="save"> Salvează </string>
+
+    <string name="status_converting"> Se extrage audio... </string>
+    <string name="status_converting_percent"> Se extrage audio... %1$d%% </string>
+    <string name="status_done"> Gata! Fișierul audio e pregătit. </string>
+    <string name="saved"> Fișier salvat! </string>
+
+    <string name="error_cannot_open"> Fișierul nu poate fi citit. </string>
+    <string name="error_no_audio"> Acest video nu conține sunet. </string>
+    <string name="error_unsupported"> formatul audio al acestui video nu e suportat. </string>
+    <string name="error_write"> fișierul audio nu a putut fi creat. Verifică spațiul liber. </string>
+
+    <string name="error_corrupted"> Video-ul pare deteriorat. Conversia s-a oprit. </string>
+    <string name="error_save"> Fișierul nu a putut fi salvat. Încearcă alt folder. </string>
+    <string name="error_unexpecred"> A apărut o eroare neașteptată. </string>
 </resources>
