@@ -22,5 +22,5 @@
 
     <string name="error_corrupted"> Video-ul pare deteriorat. Conversia s-a oprit. </string>
     <string name="error_save"> Fișierul nu a putut fi salvat. Încearcă alt folder. </string>
-    <string name="error_unexpecred"> A apărut o eroare neașteptată. </string>
+    <string name="error_unexpected"> A apărut o eroare neașteptată. </string>
 </resources>

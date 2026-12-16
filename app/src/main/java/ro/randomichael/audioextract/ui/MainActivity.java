@@ -1,6 +1,7 @@
 package ro.randomichael.audioextract.ui;
 
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 
@@ -68,7 +69,24 @@ public class MainActivity extends AppCompatActivity {
 
     private void render(UiState state){
 
-        // TODO
+        if(state.equals(UiState.CONVERTING)) {
+            buttonPick.setEnabled(false);
+            progressBar.setVisibility(View.VISIBLE);
+            buttonCancel.setVisibility(View.VISIBLE);
+        }else{
+            buttonPick.setEnabled(true);
+            progressBar.setVisibility(View.GONE);
+            buttonCancel.setVisibility(View.GONE);
+        }
 
+        if(state.equals(UiState.VIDEO_SELECTED) || state.equals(UiState.DONE))
+            buttonConvert.setEnabled(true);
+        else
+            buttonConvert.setEnabled(false);
+
+        if(state.equals(UiState.DONE))
+            buttonSave.setVisibility(View.VISIBLE);
+        else
+            buttonSave.setVisibility(View.GONE);
     }
 }
